@@ -5,16 +5,16 @@ Welcome to the HawkEye Security Scanner documentation wiki. This centralized res
 ## 🎯 Quick Navigation
 
 ### 🚀 Getting Started
-- **[📘 Installation Guide](installation.md)** - Complete setup and deployment instructions with AI provider configuration
-- **[🛠️ Workflow Guide](workflow_guide.md)** - 15 step-by-step scenarios for all use cases including AI analysis
-- **[📋 User Manual](user_manual.md)** - Comprehensive usage guide with AI-powered threat analysis features
+- **[📘 Installation Guide](Installation)** - Complete setup and deployment instructions with AI provider configuration
+- **[🛠️ Workflow Guide](Workflow-Guide)** - 15 step-by-step scenarios for all use cases including AI analysis
+- **[📋 User Manual](User-Manual)** - Comprehensive usage guide with AI-powered threat analysis features
 
 ### 🔧 Technical Resources
-- **[🔧 API Documentation](api/README.md)** - Developer reference and MCP introspection APIs
-- **[🔒 Security Guidelines](security_guidelines.md)** - Essential legal, ethical, and compliance guidance
+- **[🔧 API Documentation](API-Documentation)** - Developer reference and MCP introspection APIs
+- **[🔒 Security Guidelines](Security-Guidelines)** - Essential legal, ethical, and compliance guidance
 
 ### 👨‍💻 Developer Resources
-- **[Developer Documentation](dev_notes/README.md)** - **Complete physical design and architecture documentation**
+- **[Developer Documentation](Developer-Documentation)** - **Complete physical design and architecture documentation**
   
   *This comprehensive developer resource contains detailed technical documentation covering the entire application architecture, including design patterns, component analysis, UML diagrams, and implementation details. Essential for developers who need to understand the internal workings, contribute to the codebase, or extend HawkEye's capabilities.*
 
@@ -80,24 +80,24 @@ Comprehensive technical architecture documentation:
 ## 🎯 Documentation by User Type
 
 ### 🔰 **New Users**
-1. Start with [Installation Guide](installation.md)
-2. Follow [Workflow Guide](workflow_guide.md) scenarios
-3. Reference [User Manual](user_manual.md) for detailed commands
+1. Start with [Installation Guide](Installation)
+2. Follow [Workflow Guide](Workflow-Guide) scenarios
+3. Reference [User Manual](User-Manual) for detailed commands
 
 ### 🛡️ **Security Professionals**
-1. Review [Security Guidelines](security_guidelines.md) for compliance
-2. Use [Workflow Guide](workflow_guide.md) for assessment procedures
-3. Reference [User Manual](user_manual.md) for advanced features
+1. Review [Security Guidelines](Security-Guidelines) for compliance
+2. Use [Workflow Guide](Workflow-Guide) for assessment procedures
+3. Reference [User Manual](User-Manual) for advanced features
 
 ### 👨‍💻 **Developers & Contributors**
-1. Read [Developer Documentation](dev_notes/README.md) for architecture understanding
-2. Reference [API Documentation](api/README.md) for integration
-3. Follow [Installation Guide](installation.md) for development setup
+1. Read [Developer Documentation](Developer-Documentation) for architecture understanding
+2. Reference [API Documentation](API-Documentation) for integration
+3. Follow [Installation Guide](Installation) for development setup
 
 ### 🏢 **Enterprise Users**
-1. Review [Security Guidelines](security_guidelines.md) for policies
-2. Use [Installation Guide](installation.md) for deployment
-3. Reference [Workflow Guide](workflow_guide.md) for scaled operations
+1. Review [Security Guidelines](Security-Guidelines) for policies
+2. Use [Installation Guide](Installation) for deployment
+3. Reference [Workflow Guide](Workflow-Guide) for scaled operations
 
 ---
 
@@ -124,7 +124,7 @@ When updating documentation:
 4. **Test all examples** to ensure they work correctly
 5. **Follow established formatting** and structure patterns
 
-For technical architecture changes, update the [Developer Documentation](dev_notes/README.md) which contains the comprehensive design and implementation details.
+For technical architecture changes, update the [Developer Documentation](Developer-Documentation) which contains the comprehensive design and implementation details.
 
 ---
 
@@ -133,7 +133,7 @@ For technical architecture changes, update the [Developer Documentation](dev_not
 - 🐛 **Issues**: Report problems via GitHub Issues
 - 💬 **Discussions**: Community support via GitHub Discussions
 - 📖 **Updates**: Check this wiki for the latest documentation
-- 🔧 **Technical Details**: See [Developer Documentation](dev_notes/README.md) for architecture information
+- 🔧 **Technical Details**: See [Developer Documentation](Developer-Documentation) for architecture information
 
 ---
 

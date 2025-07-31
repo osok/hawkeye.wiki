@@ -4,6 +4,8 @@
 
 This comprehensive developer documentation covers the complete physical design and architecture of the Hawkeye Security Scanner application. The documentation is organized into logical phases that build upon each other, providing developers with a thorough understanding of the system's design patterns, architecture, and implementation details.
 
+> **📝 Note**: This wiki page provides a comprehensive overview of the developer documentation. The complete technical documentation with 50+ detailed files, UML diagrams, and architecture analysis is maintained in the source repository at `docs/wiki-content/dev_notes/`. For the most detailed technical implementation information, developers should reference the source repository directly.
+
 ## Table of Contents
 
 - [Foundation & Design Patterns](#foundation--design-patterns)
@@ -25,37 +27,47 @@ Understanding the fundamental design patterns used throughout the application is
 
 ### Design Pattern Documentation
 
-- **[Abstract Base Class Pattern](design-patterns/abstract-base-class-pattern.md)**
+The HawkEye architecture implements 8 fundamental design patterns with comprehensive UML diagrams and examples:
+
+- **Abstract Base Class Pattern**
   - Analysis of MCPDetector, BaseScanner, RiskAssessor, BaseReporter
   - UML class diagrams and implementation examples
+  - *Detailed documentation: `dev_notes/design-patterns/abstract-base-class-pattern.md`*
 
-- **[Strategy Pattern](design-patterns/strategy-pattern.md)**
+- **Strategy Pattern**
   - Detection strategies and algorithm families
   - Context switching and runtime behavior modification
+  - *Detailed documentation: `dev_notes/design-patterns/strategy-pattern.md`*
 
-- **[Factory Pattern](design-patterns/factory-pattern.md)**
+- **Factory Pattern**
   - Pipeline creation, transport factory, reporter factory
   - Abstract factory and factory method implementations
+  - *Detailed documentation: `dev_notes/design-patterns/factory-pattern.md`*
 
-- **[Command Pattern](design-patterns/command-pattern.md)**
+- **Command Pattern**
   - CLI command structure and Click framework usage
   - Command hierarchy and parameter handling
+  - *Detailed documentation: `dev_notes/design-patterns/command-pattern.md`*
 
-- **[Template Method Pattern](design-patterns/template-method-pattern.md)**
+- **Template Method Pattern**
   - Algorithm skeleton definition and customization points
   - Base class abstract methods and concrete implementations
+  - *Detailed documentation: `dev_notes/design-patterns/template-method-pattern.md`*
 
-- **[Chain of Responsibility Pattern](design-patterns/chain-of-responsibility-pattern.md)**
+- **Chain of Responsibility Pattern**
   - Detection pipeline and assessment chain
   - Handler chain and request processing flow
+  - *Detailed documentation: `dev_notes/design-patterns/chain-of-responsibility-pattern.md`*
 
-- **[Builder Pattern](design-patterns/builder-pattern.md)**
+- **Builder Pattern**
   - Complex object construction patterns
   - ReportData, PipelineConfig, and step-by-step construction
+  - *Detailed documentation: `dev_notes/design-patterns/builder-pattern.md`*
 
-- **[Adapter Pattern](design-patterns/adapter-pattern.md)**
+- **Adapter Pattern**
   - Transport layers and compatibility layers
   - MCP version adaptation and interface translation
+  - *Detailed documentation: `dev_notes/design-patterns/adapter-pattern.md`*
 
 ---
 
@@ -63,15 +75,17 @@ Understanding the fundamental design patterns used throughout the application is
 
 ### System-Wide Architecture
 
-- **[System Overview](architecture/system-overview.md)**
+- **System Overview**
   - Comprehensive class relationship diagrams
   - Module dependencies and layered architecture
   - Component interaction patterns
+  - *Detailed documentation: `dev_notes/architecture/system-overview.md`*
 
-- **[Data Flow Architecture](architecture/data-flow-architecture.md)**
+- **Data Flow Architecture**
   - End-to-end data flow mapping
   - Transformation points and data structures
   - Serialization and consistency checks
+  - *Detailed documentation: `dev_notes/architecture/data-flow-architecture.md`*
 
 ---
 
@@ -82,97 +96,119 @@ Understanding the fundamental design patterns used throughout the application is
 The network scanning subsystem provides comprehensive port scanning and service detection capabilities.
 
 #### Architecture Documentation
-- **[Class Diagram](scan/class-diagram.md)**
+- **Class Diagram**
   - Scanner module hierarchy and inheritance relationships
   - BaseScanner, TCPScanner, UDPScanner composition
+  - *Detailed documentation: `dev_notes/scan/class-diagram.md`*
 
-- **[Sequence Diagram](scan/sequence-diagram.md)**
+- **Sequence Diagram**
   - Complete scanning workflow from CLI to results
   - Target enumeration and result aggregation flow
+  - *Detailed documentation: `dev_notes/scan/sequence-diagram.md`*
 
-- **[State Diagram](scan/state-diagram.md)**
+- **State Diagram**
   - Scan task lifecycle states and transitions
   - Error handling and timeout management
+  - *Detailed documentation: `dev_notes/scan/state-diagram.md`*
 
 #### Component Deep Dive
-- **[Scanner Components](scan/scanner-components.md)**
+- **Scanner Components**
   - BaseScanner implementation and concrete scanners
   - Scanning algorithms and optimization strategies
+  - *Detailed documentation: `dev_notes/scan/scanner-components.md`*
 
-- **[Connection Pool](scan/connection-pool.md)**
+- **Connection Pool**
   - Thread pool management and task scheduling
   - Resource management and scaling patterns
+  - *Detailed documentation: `dev_notes/scan/connection-pool.md`*
 
-- **[Target Enumeration](scan/target-enumeration.md)**
+- **Target Enumeration**
   - CIDR expansion and IP range processing
   - Hostname resolution and DNS handling
+  - *Detailed documentation: `dev_notes/scan/target-enumeration.md`*
 
-- **[Service Fingerprinting](scan/service-fingerprinting.md)**
+- **Service Fingerprinting**
   - Service detection algorithms and signature matching
   - Protocol identification and classification
+  - *Detailed documentation: `dev_notes/scan/service-fingerprinting.md`*
 
-- **[Rate Limiting](scan/rate-limiting.md)**
+- **Rate Limiting**
   - Rate limiting algorithms and performance optimization
   - Load balancing and throttling mechanisms
+  - *Detailed documentation: `dev_notes/scan/rate-limiting.md`*
 
 ### DETECT Command
 
 The detection subsystem identifies and analyzes MCP servers and related security configurations.
 
 #### Architecture Documentation
-- **[Class Diagram](detect/class-diagram.md)**
+- **Class Diagram**
   - MCPDetector hierarchy and concrete detectors
   - Detection pipeline component relationships
+  - *Detailed documentation: `dev_notes/detect/class-diagram.md`*
 
-- **[Sequence Diagram](detect/sequence-diagram.md)**
+- **Sequence Diagram**
   - Comprehensive detection workflow
   - Process enumeration, config discovery, protocol verification
+  - *Detailed documentation: `dev_notes/detect/sequence-diagram.md`*
 
-- **[State Diagram](detect/state-diagram.md)**
+- **State Diagram**
   - Pipeline execution states and error handling
   - Retry logic and fallback mechanisms
+  - *Detailed documentation: `dev_notes/detect/state-diagram.md`*
 
 #### Detection Components
-- **[MCP Introspection](detect/mcp-introspection.md)**
+- **MCP Introspection**
   - Introspection protocol implementation
   - Transport layer abstraction and capability discovery
+  - *Detailed documentation: `dev_notes/detect/mcp-introspection.md`*
 
-- **[Process Enumeration](detect/process-enumeration.md)**
+- **Process Enumeration**
   - Process discovery and environment analysis
   - Node.js specific detection patterns
+  - *Detailed documentation: `dev_notes/detect/process-enumeration.md`*
 
-- **[Config Discovery](detect/config-discovery.md)**
+- **Config Discovery**
   - Configuration file discovery algorithms
   - Package.json, Docker, and environment file parsing
+  - *Detailed documentation: `dev_notes/detect/config-discovery.md`*
 
-- **[Protocol Verification](detect/protocol-verification.md)**
+- **Protocol Verification**
   - MCP handshake simulation and verification
   - Transport layer identification algorithms
+  - *Detailed documentation: `dev_notes/detect/protocol-verification.md`*
 
-- **[Transport Detection](detect/transport-detection.md)**
+- **Transport Detection**
   - Transport layer architecture (HTTP, SSE, stdio)
   - Connection management and retry strategies
+  - *Detailed documentation: `dev_notes/detect/transport-detection.md`*
 
-- **[Risk Assessment](detect/risk-assessment.md)**
+- **Risk Assessment**
   - Risk scoring algorithms and CVSS integration
   - Vulnerability identification and compliance mapping
+  - *Detailed documentation: `dev_notes/detect/risk-assessment.md`*
 
 #### Advanced Detection Features
-- **[Docker Inspection](detect/docker-inspection.md)**
+- **Docker Inspection**
   - Container analysis and environment detection
   - Security context analysis
+  - *Detailed documentation: `dev_notes/detect/docker-inspection.md`*
 
-- **[NPX Detection](detect/npx-detection.md)**
+- **NPX Detection**
   - NPX-based MCP server discovery
   - Package.json analysis and dependency tracking
+  - *Detailed documentation: `dev_notes/detect/npx-detection.md`*
 
-- **[Environment Analysis](detect/environment-analysis.md)**
+- **Environment Analysis**
   - Environment variable analysis algorithms
   - System context detection and security evaluation
+  - *Detailed documentation: `dev_notes/detect/environment-analysis.md`*
 
 ### ANALYZE-THREATS Command
 
 The AI-powered threat analysis subsystem provides comprehensive security assessment and reporting.
+
+> **📝 Note**: Detailed architecture diagrams, component analysis, and implementation guides for all sections below are available in the corresponding `dev_notes/` subdirectories in the source repository.
 
 #### Architecture Documentation
 - **[Class Diagram](analyze-threats/class-diagram.md)**
@@ -225,6 +261,8 @@ The AI-powered threat analysis subsystem provides comprehensive security assessm
 
 ## Integration & Workflows
 
+> **📝 Note**: Complete workflow documentation, integration guides, and detailed analysis are available in `dev_notes/workflows/` and `dev_notes/integration/` directories.
+
 ### Cross-Command Integration
 - **[End-to-End Sequence](workflows/end-to-end-sequence.md)**
   - Complete scan → detect → analyze-threats workflow
@@ -255,6 +293,8 @@ The AI-powered threat analysis subsystem provides comprehensive security assessm
 
 ## Performance & Scalability
 
+> **📝 Note**: Detailed performance analysis, benchmarking results, and optimization strategies are documented in `dev_notes/performance/`.
+
 ### Performance Analysis
 - **[Performance Analysis](performance/performance-analysis.md)**
   - Performance metrics and benchmarking results
@@ -277,6 +317,8 @@ The AI-powered threat analysis subsystem provides comprehensive security assessm
 
 ## Security & Compliance
 
+> **📝 Note**: Comprehensive security architecture documentation and compliance guidelines are available in `dev_notes/security/`.
+
 ### Security Architecture
 - **[Security Architecture](security/security-architecture.md)**
   - Security-by-design principles
@@ -289,6 +331,8 @@ The AI-powered threat analysis subsystem provides comprehensive security assessm
 ---
 
 ## Development Guidelines
+
+> **📝 Note**: Complete development guidelines, extension architecture, and testing procedures are documented in `dev_notes/development/`.
 
 ### Developer Resources
 - **[Extension Architecture](development/extension-architecture.md)**
@@ -314,11 +358,11 @@ The AI-powered threat analysis subsystem provides comprehensive security assessm
 8. **Development** (Phase 8): [Development Guidelines](#development-guidelines)
 
 ### By Component Type
-- **Architecture**: [System Overview](architecture/system-overview.md), [Data Flow](architecture/data-flow-architecture.md)
-- **Networking**: [Scan Command](#scan-command) documentation
-- **Detection**: [Detect Command](#detect-command) documentation
-- **AI Analysis**: [Analyze-Threats Command](#analyze-threats-command) documentation
-- **Integration**: [Workflows](workflows/) and [Integration](integration/) documentation
+- **Architecture**: System Overview and Data Flow documentation in `dev_notes/architecture/`
+- **Networking**: SCAN Command documentation in `dev_notes/scan/`
+- **Detection**: DETECT Command documentation in `dev_notes/detect/`
+- **AI Analysis**: ANALYZE-THREATS Command documentation in `dev_notes/analyze-threats/`
+- **Integration**: Workflows and Integration documentation in `dev_notes/workflows/` and `dev_notes/integration/`
 
 ### Documentation Statistics
 - **Total Documentation Files**: 50+ comprehensive files
@@ -326,6 +370,32 @@ The AI-powered threat analysis subsystem provides comprehensive security assessm
 - **Design Patterns**: 8 fundamental patterns documented with examples
 - **Command Documentation**: Complete coverage of all 3 major commands
 - **Cross-cutting Concerns**: Performance, security, and development guidelines
+
+---
+
+## Accessing Complete Technical Documentation
+
+This wiki page provides a comprehensive overview of the HawkEye developer documentation. For complete technical implementation details:
+
+### 📁 **Source Repository Access**
+The complete technical documentation is maintained at:
+- **Location**: `docs/wiki-content/dev_notes/` (in the source repository)
+- **Content**: 50+ detailed documentation files with UML diagrams
+- **Scope**: Complete architecture analysis, implementation details, and technical specifications
+
+### 📚 **Documentation Categories Available**
+- **Design Patterns** (8 patterns): `dev_notes/design-patterns/`
+- **Architecture Documentation**: `dev_notes/architecture/`
+- **Command Documentation**: `dev_notes/scan/`, `dev_notes/detect/`, `dev_notes/analyze-threats/`
+- **Integration & Workflows**: `dev_notes/workflows/`, `dev_notes/integration/`
+- **Performance & Scalability**: `dev_notes/performance/`
+- **Security & Development**: `dev_notes/security/`, `dev_notes/development/`
+
+### 🎯 **For Contributors**
+1. **Clone the repository** to access complete technical documentation
+2. **Reference this wiki** for high-level architecture understanding
+3. **Use the detailed docs** in `dev_notes/` for implementation guidance
+4. **Follow established patterns** documented in the design pattern files
 
 ---
 
