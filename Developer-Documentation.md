@@ -211,49 +211,49 @@ The AI-powered threat analysis subsystem provides comprehensive security assessm
 > **📝 Note**: Detailed architecture diagrams, component analysis, and implementation guides for all sections below are available in the corresponding `dev_notes/` subdirectories in the source repository.
 
 #### Architecture Documentation
-- **[Class Diagram](analyze-threats/class-diagram.md)**
+- **[Class Diagram](dev_notes/analyze-threats/class-diagram.md)**
   - AI threat analysis module components
   - Provider abstractions and analysis pipeline
 
-- **[Sequence Diagram](analyze-threats/sequence-diagram.md)**
+- **[Sequence Diagram](dev_notes/analyze-threats/sequence-diagram.md)**
   - AI-powered analysis workflow
   - Model invocation and parallel processing flows
 
-- **[State Diagram](analyze-threats/state-diagram.md)**
+- **[State Diagram](dev_notes/analyze-threats/state-diagram.md)**
   - Analysis task lifecycle and state transitions
   - Queuing, processing, and error handling
 
 #### AI Components
-- **[AI Providers](analyze-threats/ai-providers.md)**
+- **[AI Providers](dev_notes/analyze-threats/ai-providers.md)**
   - Multi-provider system architecture
   - Provider selection and cost optimization
 
-- **[Threat Modeling](analyze-threats/threat-modeling.md)**
+- **[Threat Modeling](dev_notes/analyze-threats/threat-modeling.md)**
   - Threat modeling algorithms and attack vector generation
   - MITRE ATT&CK framework integration
 
-- **[Vulnerability Assessment](analyze-threats/vulnerability-assessment.md)**
+- **[Vulnerability Assessment](dev_notes/analyze-threats/vulnerability-assessment.md)**
   - Vulnerability mapping and CVSS scoring
   - Exploit development and remediation recommendations
 
-- **[Risk Prioritization](analyze-threats/risk-prioritization.md)**
+- **[Risk Prioritization](dev_notes/analyze-threats/risk-prioritization.md)**
   - Risk calculation algorithms and scoring matrices
   - Business impact assessment and compliance integration
 
-- **[Report Generation](analyze-threats/report-generation.md)**
+- **[Report Generation](dev_notes/analyze-threats/report-generation.md)**
   - Multi-format report generation system
   - Template engine and visualization components
 
 #### Advanced Analysis Features
-- **[Attack Chain Analysis](analyze-threats/attack-chain-analysis.md)**
+- **[Attack Chain Analysis](dev_notes/analyze-threats/attack-chain-analysis.md)**
   - Attack path discovery and chain construction
   - Multi-step attack scenario modeling
 
-- **[Compliance Mapping](analyze-threats/compliance-mapping.md)**
+- **[Compliance Mapping](dev_notes/analyze-threats/compliance-mapping.md)**
   - Regulatory framework compliance assessment
   - Control mapping and automated reporting
 
-- **[Threat Intelligence](analyze-threats/threat-intelligence.md)**
+- **[Threat Intelligence](dev_notes/analyze-threats/threat-intelligence.md)**
   - Threat intelligence database integration
   - IOC matching and threat actor attribution
 
@@ -264,28 +264,28 @@ The AI-powered threat analysis subsystem provides comprehensive security assessm
 > **📝 Note**: Complete workflow documentation, integration guides, and detailed analysis are available in `dev_notes/workflows/` and `dev_notes/integration/` directories.
 
 ### Cross-Command Integration
-- **[End-to-End Sequence](workflows/end-to-end-sequence.md)**
+- **[End-to-End Sequence](dev_notes/workflows/end-to-end-sequence.md)**
   - Complete scan → detect → analyze-threats workflow
   - Data transformation and error recovery mechanisms
 
-- **[Data Flow Architecture](workflows/data-flow-architecture.md)**
+- **[Data Flow Architecture](dev_notes/workflows/data-flow-architecture.md)**
   - Data structures and transformation pipeline
   - Serialization points and validation checks
 
-- **[Error Handling](workflows/error-handling.md)**
+- **[Error Handling](dev_notes/workflows/error-handling.md)**
   - Error propagation and handling strategies
   - Recovery mechanisms and logging workflows
 
 ### Integration Points
-- **[CLI Architecture](integration/cli-architecture.md)**
+- **[CLI Architecture](dev_notes/integration/cli-architecture.md)**
   - Command-line interface design and parameter flow
   - Configuration management and progress reporting
 
-- **[Reporting System](integration/reporting-system.md)**
+- **[Reporting System](dev_notes/integration/reporting-system.md)**
   - Multi-format reporting pipeline
   - Report aggregation and template customization
 
-- **[Configuration Management](integration/configuration-management.md)**
+- **[Configuration Management](dev_notes/integration/configuration-management.md)**
   - Settings hierarchy and configuration inheritance
   - Environment-specific configurations and security
 
@@ -296,20 +296,20 @@ The AI-powered threat analysis subsystem provides comprehensive security assessm
 > **📝 Note**: Detailed performance analysis, benchmarking results, and optimization strategies are documented in `dev_notes/performance/`.
 
 ### Performance Analysis
-- **[Performance Analysis](performance/performance-analysis.md)**
+- **[Performance Analysis](dev_notes/performance/performance-analysis.md)**
   - Performance metrics and benchmarking results
   - Scalability bottlenecks and optimization opportunities
 
-- **[Scalability Architecture](performance/scalability-architecture.md)**
+- **[Scalability Architecture](dev_notes/performance/scalability-architecture.md)**
   - Horizontal and vertical scaling strategies
   - Distributed processing and load balancing
 
 ### Optimization Strategies
-- **[Caching Strategies](performance/caching-strategies.md)**
+- **[Caching Strategies](dev_notes/performance/caching-strategies.md)**
   - Caching and memory optimization patterns
   - Object pooling and resource reuse
 
-- **[Concurrency Patterns](performance/concurrency-patterns.md)**
+- **[Concurrency Patterns](dev_notes/performance/concurrency-patterns.md)**
   - Threading models and async/await patterns
   - Parallel processing and synchronization
 
@@ -320,11 +320,11 @@ The AI-powered threat analysis subsystem provides comprehensive security assessm
 > **📝 Note**: Comprehensive security architecture documentation and compliance guidelines are available in `dev_notes/security/`.
 
 ### Security Architecture
-- **[Security Architecture](security/security-architecture.md)**
+- **[Security Architecture](dev_notes/security/security-architecture.md)**
   - Security-by-design principles
   - Threat modeling and vulnerability prevention
 
-- **[Credential Management](security/credential-management.md)**
+- **[Credential Management](dev_notes/security/credential-management.md)**
   - Secure handling of API keys and credentials
   - Encryption and access control mechanisms
 
@@ -335,11 +335,11 @@ The AI-powered threat analysis subsystem provides comprehensive security assessm
 > **📝 Note**: Complete development guidelines, extension architecture, and testing procedures are documented in `dev_notes/development/`.
 
 ### Developer Resources
-- **[Extension Architecture](development/extension-architecture.md)**
+- **[Extension Architecture](dev_notes/development/extension-architecture.md)**
   - Plugin system and extension points
   - Custom detector and assessor development
 
-- **[Testing Guidelines](development/testing-guidelines.md)**
+- **[Testing Guidelines](dev_notes/development/testing-guidelines.md)**
   - Testing strategies and coverage requirements
   - Test automation and quality assurance
 
