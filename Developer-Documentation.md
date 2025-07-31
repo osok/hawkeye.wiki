@@ -32,42 +32,42 @@ The HawkEye architecture implements 8 fundamental design patterns with comprehen
 - **Abstract Base Class Pattern**
   - Analysis of MCPDetector, BaseScanner, RiskAssessor, BaseReporter
   - UML class diagrams and implementation examples
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/design-patterns/abstract-base-class-pattern.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/abstract-base-class-pattern)*
 
 - **Strategy Pattern**
   - Detection strategies and algorithm families
   - Context switching and runtime behavior modification
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/design-patterns/strategy-pattern.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/strategy-pattern)*
 
 - **Factory Pattern**
   - Pipeline creation, transport factory, reporter factory
   - Abstract factory and factory method implementations
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/design-patterns/factory-pattern.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/factory-pattern)*
 
 - **Command Pattern**
   - CLI command structure and Click framework usage
   - Command hierarchy and parameter handling
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/design-patterns/command-pattern.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/command-pattern)*
 
 - **Template Method Pattern**
   - Algorithm skeleton definition and customization points
   - Base class abstract methods and concrete implementations
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/design-patterns/template-method-pattern.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/template-method-pattern)*
 
 - **Chain of Responsibility Pattern**
   - Detection pipeline and assessment chain
   - Handler chain and request processing flow
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/design-patterns/chain-of-responsibility-pattern.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/chain-of-responsibility-pattern)*
 
 - **Builder Pattern**
   - Complex object construction patterns
   - ReportData, PipelineConfig, and step-by-step construction
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/design-patterns/builder-pattern.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/builder-pattern)*
 
 - **Adapter Pattern**
   - Transport layers and compatibility layers
   - MCP version adaptation and interface translation
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/design-patterns/adapter-pattern.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/adapter-pattern)*
 
 ---
 
@@ -79,13 +79,13 @@ The HawkEye architecture implements 8 fundamental design patterns with comprehen
   - Comprehensive class relationship diagrams
   - Module dependencies and layered architecture
   - Component interaction patterns
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/architecture/system-overview.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/system-overview)*
 
 - **Data Flow Architecture**
   - End-to-end data flow mapping
   - Transformation points and data structures
   - Serialization and consistency checks
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/architecture/data-flow-architecture.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/data-flow-architecture)*
 
 ---
 
@@ -99,43 +99,43 @@ The network scanning subsystem provides comprehensive port scanning and service 
 - **Class Diagram**
   - Scanner module hierarchy and inheritance relationships
   - BaseScanner, TCPScanner, UDPScanner composition
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/scan/class-diagram.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/class-diagram)*
 
 - **Sequence Diagram**
   - Complete scanning workflow from CLI to results
   - Target enumeration and result aggregation flow
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/scan/sequence-diagram.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/sequence-diagram)*
 
 - **State Diagram**
   - Scan task lifecycle states and transitions
   - Error handling and timeout management
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/scan/state-diagram.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/state-diagram)*
 
 #### Component Deep Dive
 - **Scanner Components**
   - BaseScanner implementation and concrete scanners
   - Scanning algorithms and optimization strategies
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/scan/scanner-components.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/scanner-components)*
 
 - **Connection Pool**
   - Thread pool management and task scheduling
   - Resource management and scaling patterns
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/scan/connection-pool.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/connection-pool)*
 
 - **Target Enumeration**
   - CIDR expansion and IP range processing
   - Hostname resolution and DNS handling
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/scan/target-enumeration.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/target-enumeration)*
 
 - **Service Fingerprinting**
   - Service detection algorithms and signature matching
   - Protocol identification and classification
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/scan/service-fingerprinting.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/service-fingerprinting)*
 
 - **Rate Limiting**
   - Rate limiting algorithms and performance optimization
   - Load balancing and throttling mechanisms
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/scan/rate-limiting.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/rate-limiting)*
 
 ### DETECT Command
 
@@ -145,64 +145,64 @@ The detection subsystem identifies and analyzes MCP servers and related security
 - **Class Diagram**
   - MCPDetector hierarchy and concrete detectors
   - Detection pipeline component relationships
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/detect/class-diagram.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/class-diagram)*
 
 - **Sequence Diagram**
   - Comprehensive detection workflow
   - Process enumeration, config discovery, protocol verification
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/detect/sequence-diagram.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/sequence-diagram)*
 
 - **State Diagram**
   - Pipeline execution states and error handling
   - Retry logic and fallback mechanisms
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/detect/state-diagram.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/state-diagram)*
 
 #### Detection Components
 - **MCP Introspection**
   - Introspection protocol implementation
   - Transport layer abstraction and capability discovery
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/detect/mcp-introspection.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/mcp-introspection)*
 
 - **Process Enumeration**
   - Process discovery and environment analysis
   - Node.js specific detection patterns
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/detect/process-enumeration.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/process-enumeration)*
 
 - **Config Discovery**
   - Configuration file discovery algorithms
   - Package.json, Docker, and environment file parsing
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/detect/config-discovery.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/config-discovery)*
 
 - **Protocol Verification**
   - MCP handshake simulation and verification
   - Transport layer identification algorithms
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/detect/protocol-verification.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/protocol-verification)*
 
 - **Transport Detection**
   - Transport layer architecture (HTTP, SSE, stdio)
   - Connection management and retry strategies
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/detect/transport-detection.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/transport-detection)*
 
 - **Risk Assessment**
   - Risk scoring algorithms and CVSS integration
   - Vulnerability identification and compliance mapping
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/detect/risk-assessment.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/risk-assessment)*
 
 #### Advanced Detection Features
 - **Docker Inspection**
   - Container analysis and environment detection
   - Security context analysis
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/detect/docker-inspection.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/docker-inspection)*
 
 - **NPX Detection**
   - NPX-based MCP server discovery
   - Package.json analysis and dependency tracking
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/detect/npx-detection.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/npx-detection)*
 
 - **Environment Analysis**
   - Environment variable analysis algorithms
   - System context detection and security evaluation
-  - *[Detailed documentation](https://github.com/osok/hawkeye.wiki/blob/master/dev_notes/detect/environment-analysis.md)*
+  - *[Detailed documentation](https://github.com/osok/hawkeye/wiki/environment-analysis)*
 
 ### ANALYZE-THREATS Command
 
